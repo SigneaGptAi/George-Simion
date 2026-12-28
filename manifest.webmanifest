@@ -1,0 +1,17 @@
+{
+  "name": "ROMANIA DIGITAL",
+  "short_name": "RO DIGITAL",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101a2d",
+  "theme_color": "#101a2d",
+  "description": "Portal civic demonstrativ pentru informații publice.",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
